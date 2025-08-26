@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css">
+
+  </head>
+  <body>
+    <section class="hero-section vh-100 w-100 position-relative">
+      <!-- Desktop Side Nav -->
+      <div class="side-nav d-md-flex d-none">
+        <div class="logo-futureready">
+          <a href="">
+            <img src="./images/main-logo-white.png" alt="Logo" />
+          </a>
+        </div>
+
+        <div class="hamburgermenu" id="desktopHamburger">
+          <img src="./images/hamburger.png" alt="Menu" />
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="side-menu" id="desktopSideMenu">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="overlay" id="desktopOverlay"></div>
+
+        <div class="menu-contact">CONTACT US</div>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div class="mobile-nav d-md-none d-block">
+        <div class="hamburgermenu" id="mobileHamburger">
+          <img src="./images/hamburger.png" alt="Menu" />
+        </div>
+
+        <div class="side-menu" id="mobileSideMenu">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="overlay" id="mobileOverlay"></div>
+      </div>
+
+      <!-- Background Video -->
+      <div class="video-background h-100 w-100">
+        <video autoplay muted loop class="w-100 h-100 object-fit-cover">
+          <source
+            src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </div>
+
+      <!-- Center Content -->
+      <div class="hero-section-inner h-100 w-100">
+        <div
+          class="hero-center-text h-100 w-100 d-flex justify-content-center flex-column align-items-center"
+        >
+          <h1 class="poppins-extrabold text-white">Futuready. Set. Go.</h1>
+          <h6 class="poppins-bold fjalla-one-regular text-white">
+            Take Me Ahead.
+          </h6>
+        </div>
+      </div>
+
+      <!-- Top Banner -->
+      <div
+        class="hero-top z-3 text-center position-absolute top-0 start-0 end-0 w-100 text-white bg-dark py-2 d-flex justify-content-center"
+      >
+        Futuready - A Full Service Creative Digital Agency
+      </div>
+    </section>
+
+    <section class="overview-section">
+      <div class="container-fluid">
+        <div class="row px-md-4 px-md-2">
+          <div class="col-md-6">
+            <div class="overview-main-text">
+              We are <br />
+              Futuready
+            </div>
+            <div class="overview-mail">
+              <a href="mailto:hello@futureadymedia.com"
+                >hello@futureadymedia.com</a
+              >
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="overview-text">
+              <p>
+                A full service creative digital agency focused on Strategy,
+                Branding, Content, Design, Marketing and Technology.
+              </p>
+            </div>
+            <div class="overview-numbers-container">
+              <div class="oveview-number">13</div>
+              <div class="overview-number-text">
+                YEARS OF CREATIVE DIGITAL EXPERIENCE
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="container-fluid">
+        <div class="row px-md-4 px-2">
+          <div class="col-md-12">
+            <div class="video-desktop-container">
+              <div class="video-desktop">
+                <img
+                  src="./images/office-new.webp"
+                  class="w-100 h-100 object-fit-cover"
+                  alt=""
+                />
+              </div>
+
+              <!-- Clickable overlay -->
+              <div class="video-caption-image">
+                <div class="video-caption">WE GET IT DONE!</div>
+                <div class="video-image">
+                  <a
+                    href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                    data-fancybox
+                    class=""
+                  >
+                    <img src="./images/play-button.png" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise">
+      <h2 class="sec-heading text-center">
+        OUR CREATIVE DIGITAL <br />
+        MARKETING EXPERTISE
+      </h2>
+
+      <div class="container-fluid">
+        <div class="expertise-contianer px-3">
+          <div class="expertise-item">
+            <div class="expertise-img">
+              <img src="./images/icons_strategy.webp" alt="" />
+            </div>
+            <div class="expertise-item-heading">
+              <h4>STRATEGY</h4>
+            </div>
+            <div class="expertise-contents">
+              <p>
+                Research<br />
+                Analysis<br />
+                Positioning<br />
+                Purpose<br />
+                Market Strategy
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-item">
+            <div class="expertise-img">
+              <img src="./images/icons_branding.webp" alt="" />
+            </div>
+            <div class="expertise-item-heading">
+              <h4>BRANDING</h4>
+            </div>
+            <div class="expertise-contents">
+              <p>
+                Identity<br />
+                Voice<br />
+                Positioning<br />
+                Audience &amp; Competitor Analysis<br />
+                Consumer Journeys<br />
+                Brand Guidelines
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-item">
+            <div class="expertise-img">
+              <img src="./images/icons_content.webp" alt="" />
+            </div>
+            <div class="expertise-item-heading">
+              <h4>CONTENT</h4>
+            </div>
+            <div class="expertise-contents">
+              <p>
+                Video<br />
+                Photography<br />
+                Animations<br />
+                Copywriting<br />
+                Social Content
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-item">
+            <div class="expertise-img">
+              <img src="./images/icons_design.webp" alt="" />
+            </div>
+            <div class="expertise-item-heading">
+              <h4>DESIGN</h4>
+            </div>
+            <div class="expertise-contents">
+              <p>
+                App Design<br />
+                Website Design<br />
+                Traditional Design<br />
+                Experience Design
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-item">
+            <div class="expertise-img">
+              <img src="./images/icons_marketing.webp" alt="" />
+            </div>
+            <div class="expertise-item-heading">
+              <h4>MARKETING</h4>
+            </div>
+            <div class="expertise-contents">
+              <p>
+                CRM<br />
+                Banner Ads &amp; Retargeting<br />
+                Email Campaigns<br />
+                Social Campaigns<br />
+                Influencer Marketing
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-item">
+            <div class="expertise-img">
+              <img src="./images/icons_technology_new.webp" alt="" />
+            </div>
+            <div class="expertise-item-heading">
+              <h4>TECHNOLOGY</h4>
+            </div>
+            <div class="expertise-contents">
+              <p>
+                Content Management Systems<br />
+                Website Development<br />
+                App Development<br />
+                E-Commerce
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands">
+      <div class="container-fluid">
+        <div class="row px-3">
+          <div class="col-md-5">
+            <div class="brand-heading">
+              <h2 class="sec-heading text-start">
+                WE WORK WITH <br />
+                REMARKABLE BRANDS
+              </h2>
+            </div>
+          </div>
+          <div class="col-md-7">
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper" id="brandsWrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Godrej" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 2" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 3" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 4" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 5" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 6" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 7" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 8" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 9" />
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Godrej" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 2" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 3" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 4" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 5" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 6" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 7" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 8" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 9" />
+                  </div>
+                </div>
+                     <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 4" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 5" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 6" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 7" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 8" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brands-image-container">
+                    <img src="./images/godrej_logo.webp" alt="Logo 9" />
+                  </div>
+                </div>
+              </div>
+              <!-- Navigation Arrows -->
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work">
+        <div class="container-fluid">
+            <div class="row px-3">
+                <div class="col-md-4">
+                    <h2 class="sec-heading text-white">
+                        LET'S WORK <br> TOGETHER
+                    </h2>
+                    <p class="text-white">We create campaigns that connect, collaborating with clients all over the world. Call us or send us an email to get started.</p>
+                </div>
+                <div class="col-md-8">
+                    <div class="form-container px-md-5 px-2">
+                        <form action="">
+                            <div class="row gx-5 gy-3">
+                                <div class="col-md-12 flex-column">
+                                    <label class="w-100" class="form-label" for="services">Need Your Services <span class="asterik">*</span> </label>
+                                    <!-- <input class="w-100 form-control" type="text" placeholder="" name="services" id="services"> -->
+                                     <select name="service" class="form-control w-100" id="services">
+                                        <option disabled selected value="">Please Select</option>
+                                        <option value="A">ABC</option>
+                                        <option value="B">XYZ</option>
+                                        <option value="C">PQR</option>
+                                     </select>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="w-100" class="form-label" for="name">Name <span class="asterik">*</span> </label>
+                                    <input class="w-100 form-control" type="text" placeholder="" name="name" id="name">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="w-100" class="form-label" for="email">Email <span class="asterik">*</span> </label>
+                                    <input class="w-100 form-control" type="text" placeholder="" name="email" id="email">
+                                </div>
+
+                                  <div class="col-md-6">
+                                    <label class="w-100" class="form-label" for="phonenumber">Phone Number <span class="asterik">*</span> </label>
+                                    <input class="w-100 form-control" type="number" placeholder="" name="phonenumber" id="phonenumber">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="w-100" class="form-label" for="companyname">Company name <span class="asterik">*</span> </label>
+                                    <input class="w-100 form-control" type="text" placeholder="" name="companyname" id="companyname">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="w-100" class="form-label" for="location">Location <span class="asterik">*</span> </label>
+                                    <input class="w-100 form-control" type="text" placeholder="" name="location" id="location">
+                                </div>
+
+                                  <div class="col-md-6 flex-column">
+                                    <label class="w-100" class="form-label" for="marketingbudget">Average Annual Marketing Budget <span class="asterik">*</span> </label>
+                                    <!-- <input class="w-100 form-control" type="text" placeholder="" name="services" id="services"> -->
+                                     <select name="marketingbudget" class="form-control w-100" id="marketingbudgets">
+                                        <option disabled selected value="">Please Select</option>
+                                        <option value="A">ABC</option>
+                                        <option value="B">XYZ</option>
+                                        <option value="C">PQR</option>
+                                     </select>
+                                </div>
+
+                                <div class="col-md-12 mb-5">
+                                    <label class="w-100" class="form-label" for="location">Message <span class="asterik">*</span> </label>
+                                    <textarea name="message" id="message" class="form-control w-100"></textarea>
+                                </div>
+
+                                <div class="col-md-12  d-flex justify-content-md-start justify-content-center">
+                                    <button type="submit" class="">Submit</button>
+                                </div>
+
+
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container-fluid ">
+            <div class="px-md-5 px-2">
+                <div class="row ">
+                    <div class="col">
+                        <div class="footer-image mb-4">
+                            <img src="./images/footer-logo-new.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="mb-4">
+                            <h4 class="footer-heading">
+                                Main
+                            </h4>
+                            <ul>
+                                <li><a href="">Home</a></li>
+                                <li><a href="">About</a></li>
+                                <li><a href="">Work</a></li>
+                                <li><a href="">Ideas</a></li>
+                                <li><a href="">Career@Futuready</a></li>
+                            </ul>
+    
+                        </div>
+                    
+                    </div>
+                     <div class="col">
+                        <div class="mb-4">
+                            <h4 class="footer-heading">
+                                Services
+                            </h4>
+                            <ul>
+                                <li><a href="">Digital Strategy</a></li>
+                                <li><a href="">Branding</a></li>
+                                <li><a href="">Content</a></li>
+                                <li><a href="">Design</a></li>
+                                <li><a href="">Digital Marketing</a></li>
+                                <li><a href="">Development</a></li>
+                            </ul>
+    
+                        </div>
+                    
+                    </div>
+                       <div class="col">
+                        <div class="mb-4">
+                            <h4 class="footer-heading">
+                                Contact
+                            </h4>
+                            <div class="footer-phone">
+                                <i class="fa fa-phone" class=""></i> &nbsp;
+                                <a href="tel:+919987348608">+91 99873 48608</a>
+                            </div>
+                              <div class="footer-mail">
+                                <i class="fa fa-envelope" class=""></i> &nbsp;
+                                <a href="mailto:hello@futureadymedia.com">hello@futureadymedia.com</a>
+                            </div>
+    
+                        </div>
+                    
+                    </div>
+                </div>
+                <hr class="border border-white border-1 opacity-25 mt-5 mb-4"> 
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="text-white">
+                        <a href=""> Orange Videos </a> | <a href="">SEO partners</a>
+                    </div>
+    
+                    <div class="text-white text-center">© Futuready 2025</div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+    <script>
+      Fancybox.bind("[data-fancybox]", {
+        Toolbar: {
+          display: ["close"],
+        },
+        Video: {
+          autoplay: true,
+        },
+      });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+ 
+
+   <script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 3,
+    grid: {
+      rows: 3,
+      fill: "row",
+    },
+    loop: true,
+    spaceBetween: 0,
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    // ✅ Responsive breakpoints
+    breakpoints: {
+      0: {
+        slidesPerView: 2,
+        grid: {
+          rows: 4,
+          fill: "row",
+        },
+      },
+      768: {
+        slidesPerView: 3,
+        grid: {
+          rows: 3,
+          fill: "row",
+        },
+      },
+    },
+  });
+</script>
+
+    </script>
+
+    <script>
+      // Desktop
+      const desktopHamburger = document.getElementById("desktopHamburger");
+      const desktopSideMenu = document.getElementById("desktopSideMenu");
+      const desktopOverlay = document.getElementById("desktopOverlay");
+
+      desktopHamburger.addEventListener("click", () => {
+        desktopSideMenu.classList.toggle("active");
+        desktopOverlay.classList.toggle("active");
+      });
+
+      desktopOverlay.addEventListener("click", () => {
+        desktopSideMenu.classList.remove("active");
+        desktopOverlay.classList.remove("active");
+      });
+
+      // Mobile
+      const mobileHamburger = document.getElementById("mobileHamburger");
+      const mobileSideMenu = document.getElementById("mobileSideMenu");
+      const mobileOverlay = document.getElementById("mobileOverlay");
+
+      mobileHamburger.addEventListener("click", () => {
+        mobileSideMenu.classList.toggle("active");
+        mobileOverlay.classList.toggle("active");
+      });
+
+      mobileOverlay.addEventListener("click", () => {
+        mobileSideMenu.classList.remove("active");
+        mobileOverlay.classList.remove("active");
+      });
+    </script>
+  </body>
+</html>

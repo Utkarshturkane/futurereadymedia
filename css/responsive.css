@@ -1,0 +1,191 @@
+@media (max-width: 767px) {
+    .hero-center-text h1 {
+        font-size: 1.9rem;
+        text-align: center;
+        margin-left: .5rem;
+        margin-right: .5rem;
+    }
+
+    .mobile-nav .hamburgermenu img {
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+    }
+
+    .mobile-nav {
+        position: fixed;
+        top: 7%;
+        z-index: 9;
+        right: 5%;
+    }
+
+    .hero-center-text h6 {
+        font-size: 1.2rem;
+        padding-bottom: .2rem;
+    }
+
+
+    .hero-center-text h6::before {
+        width: 20px;
+        height: 2px;
+    }
+
+    .side-nav {
+        padding-left: 1.8rem;
+        padding-right: 1.8rem;
+    }
+
+    .hero-top {
+        font-size: 12px;
+    }
+
+    .overview-section .overview-main-text {
+        font-size: 1.9rem;
+        margin-bottom: 4rem;
+    }
+
+    .overview-section {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .overview-section a {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+        padding-bottom: .2rem;
+
+    }
+
+    .overview-numbers-container {
+        width: 60%;
+    }
+
+    .overview-section .overview-text {
+        font-size: 1.2rem;
+        margin-bottom: 5rem;
+    }
+
+    .overview-numbers-container .oveview-number {
+        font-size: 8rem;
+    }
+
+    .overview-numbers-container .overview-number-text {
+        font-size: 1.2rem;
+    }
+
+    .video-desktop-container .video-desktop img {
+        height: 250px !important;
+        width: 100%;
+    }
+
+    .video-caption-image .video-caption {
+        font-size: 1.4rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .video-caption-image img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .video-desktop-container {
+        margin-top: -130px;
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .expertise-contianer {
+        grid-template-columns: auto auto;
+        gap: 2rem;
+    }
+
+    .sec-heading {
+        font-size: 30px;
+        text-align: center !important;
+    }
+
+
+    .brands-image-container {
+        padding: 0.5rem;
+    }
+
+
+    .swiper-button-prev,
+    .swiper-rtl .swiper-button-next {
+        left: auto !important;
+        right: 15% !important;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        width: 18px !important;
+        height: 18px !important;
+        /* margin-top: 3rem !important; */
+    }
+
+    .swiper-button-next::after,
+    .swiper-button-prev::after {
+        font-size: 18px !important;
+        font-weight: bolder;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        width: fit-content !important;
+        height: fit-content !important;
+        color: #000 !important;
+        bottom: 5% !important;
+        top: unset !important;
+    }
+
+    .swiper {
+        padding-bottom: 3rem;
+    }
+
+    .brands {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+
+    .brands-image-container img {
+        max-height: 60px;
+        width: 150px;
+    }
+
+    .swiper {
+        padding-bottom: 3rem !important;
+    }
+
+    .work {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .work p {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+
+    .work .sec-heading {
+        margin-bottom: 2rem;
+    }
+
+    .footer {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .overview-numbers-container {
+        width: 100%;
+    }
+
+    .expertise-contianer {
+        grid-template-columns: auto;
+        gap: 2rem;
+    }
+
+}
